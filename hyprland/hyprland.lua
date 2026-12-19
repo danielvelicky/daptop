@@ -1,15 +1,20 @@
 
 -- ==========================================
--- APPLICATION KEYBINDS
+-- HYPRLAND 0.57.2
+-- MINIMAL DESKTOP CONFIGURATION
 -- ==========================================
 
 local mainMod = "SUPER"
+
+-- ==========================================
+-- APPLICATION KEYBINDS
+-- ==========================================
 
 hl.bind(mainMod .. " + T", hl.dsp.exec_cmd("kitty"))
 hl.bind(mainMod .. " + W", hl.dsp.exec_cmd("firefox"))
 hl.bind(mainMod .. " + F", hl.dsp.exec_cmd("nautilus"))
 hl.bind(mainMod .. " + S", hl.dsp.exec_cmd("gnome-control-center"))
-hl.bind(mainMod .. " + TAB", hl.dsp.exec_cmd("rofi -show drun"))
+hl.bind(mainMod .. " + Tab", hl.dsp.exec_cmd("rofi -show drun"))
 
 -- ==========================================
 -- STARTUP APPLICATIONS
@@ -37,9 +42,14 @@ hl.bind("XF86AudioMute",
 -- MEDIA CONTROLS
 -- ==========================================
 
-hl.bind("XF86AudioPlay", hl.dsp.exec_cmd("playerctl play-pause"))
-hl.bind("XF86AudioNext", hl.dsp.exec_cmd("playerctl next"))
-hl.bind("XF86AudioPrev", hl.dsp.exec_cmd("playerctl previous"))
+hl.bind("XF86AudioPlay",
+    hl.dsp.exec_cmd("playerctl play-pause"))
+
+hl.bind("XF86AudioNext",
+    hl.dsp.exec_cmd("playerctl next"))
+
+hl.bind("XF86AudioPrev",
+    hl.dsp.exec_cmd("playerctl previous"))
 
 -- ==========================================
 -- APPEARANCE AND TILING
@@ -73,16 +83,9 @@ hl.config({
     },
 
     dwindle = {
-        pseudotile = true,
         preserve_split = true,
     },
-})
 
--- ==========================================
--- INPUT
--- ==========================================
-
-hl.config({
     input = {
         kb_layout = "gb",
         follow_mouse = 1,
@@ -143,15 +146,12 @@ end
 -- WINDOW CONTROLS
 -- ==========================================
 
-hl.bind(mainMod .. " + Q", hl.dsp.window.close())
+hl.bind(mainMod .. " + Q",
+    hl.dsp.window.close())
 
 hl.bind(mainMod .. " + V",
     hl.dsp.window.float({ action = "toggle" }))
 
-hl.bind(mainMod .. " + M", hl.dsp.exit())
-
-
-
-
-
-
+-- SUPER + M EXITS HYPRLAND
+hl.bind(mainMod .. " + M",
+    hl.dsp.exit())
