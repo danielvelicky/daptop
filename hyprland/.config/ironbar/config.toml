@@ -1,0 +1,18 @@
+
+position = "top"
+height = 48
+anchor_to_edges = true
+exclusive_zone = false
+
+start = []
+
+center = [
+    { type = "clock", format = "%H:%M", name = "clock" }
+]
+
+end = [
+    { type = "bluetooth", name = "bluetooth",
+      format = { disabled = "BT Off", enabled = "BT On", connected = "BT {device_alias}" } },
+    { type = "volume", name = "volume", format = "{percentage}%" },
+    { type = "battery", name = "battery", format = "{percentage}%", show_icon = false }
+]

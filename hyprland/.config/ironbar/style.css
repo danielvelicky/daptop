@@ -1,0 +1,36 @@
+
+.background,
+#bar {
+    background-color: transparent;
+    border: none;
+    box-shadow: none;
+}
+
+#bar #center,
+#bar #end {
+    background-color: rgba(0, 0, 0, 0.5);
+    border: none;
+    border-radius: 18px;
+    padding: 7px 14px;
+}
+
+#bar #end {
+    margin-left: 10px;
+}
+
+#bar label {
+    color: #FFFFFF;
+    font-family: "JetBrains Mono";
+    font-size: 12px;
+}
+
+#bar .widget-container {
+    background-color: transparent;
+    padding: 0 5px;
+}
+
+#bar button {
+    background-color: transparent;
+    border: none;
+    box-shadow: none;
+}

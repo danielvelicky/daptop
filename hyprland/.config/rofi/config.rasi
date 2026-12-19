@@ -1,0 +1,57 @@
+
+configuration {
+    modi: "drun";
+    show-icons: false;
+    font: "JetBrains Mono 12";
+}
+
+* {
+    background: #80000000;
+    foreground: #FFFFFFFF;
+}
+
+window {
+    width: 500px;
+    border: 0px;
+    border-radius: 0px;
+    padding: 15px;
+    background-color: @background;
+}
+
+mainbox {
+    background-color: transparent;
+}
+
+inputbar {
+    background-color: transparent;
+    padding: 10px;
+}
+
+prompt {
+    text-color: @foreground;
+    background-color: transparent;
+}
+
+entry {
+    text-color: @foreground;
+    background-color: transparent;
+}
+
+listview {
+    background-color: transparent;
+    spacing: 5px;
+}
+
+element {
+    background-color: transparent;
+    padding: 8px;
+}
+
+element selected {
+    background-color: #33333380;
+}
+
+element-text {
+    text-color: @foreground;
+    background-color: transparent;
+}
